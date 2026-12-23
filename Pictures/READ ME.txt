@@ -1,0 +1,5 @@
+﻿Put real product photos in this folder.
+Name each file exactly like the product, for example:
+  Chocolate Cake.jpg
+  Vanilla Cupcake.png
+Then run the project again. These photos replace the drawings in the menu.

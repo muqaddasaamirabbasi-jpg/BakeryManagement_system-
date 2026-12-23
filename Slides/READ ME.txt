@@ -1,0 +1,3 @@
+Put your own cake photos (.jpg or .png) in this folder to show them
+in the moving banner on the Dashboard.
+With no photos here, the banner uses the built-in cake pictures.
